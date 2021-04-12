@@ -25,3 +25,11 @@ Unfortunately there is no easy way to know that without trying. During our tests
 
 ### Why does it not work on iOS?
 Unfortunately Apple does not want to implement WebUSB or WebSerial on their browsers, so there is no way to support for any of this on iOS phones.
+
+## Localization & Translation
+
+### Why does your webapp not support my language (yet)?
+The work of localization was done by volunteers from our community. If your language is not support yet, you can try to help us translate this webapp into your language at [here](https://crowdin.com/project/esc-configuratorcom).
+
+### There is something wrong in XXX language translation.
+You can try to report it in [crowdin](https://crowdin.com/project/esc-configuratorcom) where we kept our localization work there.
