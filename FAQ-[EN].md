@@ -21,7 +21,7 @@ This can have different reasons:
 Native apps can force claiming a device, as outlined above, this is not possible when trying to access the device via Chrome Browser.
 
 ### How can I know if it will work on my mobile device?
-Unfortunately there is no easy way to know that without trying. During our tests we found that it will not work on a lot of Samsung devices, but seems to be working well on a lot of devices made by Chinese vendors like: Oppo, One Plus, Xiaomi. If you try it on your phone, please report back if it is not working, then we might be able to find some patterns.
+Unfortunately there is no easy way to know that without trying. During our tests we found that it will not work on a lot of Samsung devices, but seems to be working well on a lot of devices made by Chinese vendors like: OPPO, OnePlus, Huawei, Xiaomi, etc. If you try it on your own phone, please report back if it is not working, then we might be able to find some patterns.
 
 ### Why does it not work on iOS?
 Unfortunately Apple does not want to implement WebUSB or WebSerial on their browsers, so there is no way to support for any of this on iOS phones.
