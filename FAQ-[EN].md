@@ -29,7 +29,7 @@ Unfortunately Apple does not want to implement WebUSB or WebSerial on their brow
 ## Localization & Translation
 
 ### Why does your webapp not support my language (yet)?
-The work of localization was done by volunteers from our community. If your language is not support yet, you can try to help us translate this webapp into your language at [here](https://crowdin.com/project/esc-configuratorcom).
+Localization is done by volunteers from our community. If your language is not support yet, you can help us translate this webapp into your language on [crowdin](https://crowdin.com/project/esc-configuratorcom). If your language has not yet been added, feel free to [open an issue](https://github.com/stylesuxx/esc-configurator/issues/new) or drop by on [discord](https://discord.gg/QvSS5dk23C)
 
-### There is something wrong in XXX language translation.
-You can try to report it in [crowdin](https://crowdin.com/project/esc-configuratorcom) where we kept our localization work there.
+### There is something wrong with they translation of language XYZ.
+You can add a suggestion for a better translation on [crowdin](https://crowdin.com/project/esc-configuratorcom) where our localisations are kept. If you find a mistake in the source language (English) please submit a PR here.
