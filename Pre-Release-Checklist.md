@@ -11,3 +11,4 @@ Things to test before publishing a new release. Those are mainly things that are
 * [ ] Check that battery voltage is shown
 * [ ] Spin up all motors
 * [ ] Spin up a single motor
+* [ ] Check if sliders are working
