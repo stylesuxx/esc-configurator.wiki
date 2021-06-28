@@ -11,6 +11,7 @@ Things to test before publishing a new release. Those are mainly things that are
 * [ ] Disable common settings
 * [ ] Change common settings
 * [ ] Enable common settings and make sure common settings are shown out of sync
+* [ ] Flash mistagged BlHeli_S firmware and make sure that it is recognized as such
 * [ ] Check that battery voltage is shown
 * [ ] Spin up all motors
 * [ ] Spin up a single motor
