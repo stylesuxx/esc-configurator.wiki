@@ -21,7 +21,7 @@ Things to test before publishing a new release. Those are mainly things that are
 # AM32
 * [ ] Flash version 1.54
 * [ ] Check that settings can be changed and saved
-* [ ] Flash V8 bootloader
+* [ ] Flash latest [bootloader updater](https://github.com/AlkaMotors/F051_Bootloader_Updater)
 * [ ] Make sure hint is shown to flash the firmware (TODO)
 * [ ] Flash latest firmware
 * [ ] Check that settings can be changed and saved
