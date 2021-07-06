@@ -1,5 +1,6 @@
 Things to test before publishing a new release. Those are mainly things that are hard/impossible to catch via automated testing because they actually need the real hardware to run on.
 
+# BLHeli_S based
 * [ ] Flash Bluejay
 * [ ] Change settings - write, read, disconnect, read again
 * [ ] Flash different version of Bluejay, make sure settings are migrated
@@ -12,6 +13,18 @@ Things to test before publishing a new release. Those are mainly things that are
 * [ ] Change common settings
 * [ ] Enable common settings and make sure common settings are shown out of sync
 * [ ] Flash [mistagged BlHeli_S firmware](https://gist.githubusercontent.com/stylesuxx/4ffb1e6fc1e945ea6e211bbeaee2ff74/raw/1e2b4757487f78297bd011266e3da9f1ad94885e/A_H_120_REV16_7_WRONG_TAG.HEX) and make sure that it is recognized as such
+* [ ] Check that battery voltage is shown
+* [ ] Spin up all motors
+* [ ] Spin up a single motor
+* [ ] Check that sliders are working
+
+# AM32
+* [ ] Flash version 1.54
+* [ ] Check that settings can be changed and saved
+* [ ] Flash V8 bootloader
+* [ ] Make sure hint is shown to flash the firmware (TODO)
+* [ ] Flash latest firmware
+* [ ] Check that settings can be changed and saved
 * [ ] Check that battery voltage is shown
 * [ ] Spin up all motors
 * [ ] Spin up a single motor
