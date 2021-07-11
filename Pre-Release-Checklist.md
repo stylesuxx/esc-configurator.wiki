@@ -17,6 +17,7 @@ Things to test before publishing a new release. Those are mainly things that are
 * [ ] Spin up all motors
 * [ ] Spin up a single motor
 * [ ] Check that sliders are working
+* [ ] Verify that dumping firmware is possible
 
 # AM32
 * [ ] Flash version 1.54
@@ -29,3 +30,4 @@ Things to test before publishing a new release. Those are mainly things that are
 * [ ] Spin up all motors
 * [ ] Spin up a single motor
 * [ ] Check that sliders are working
+* [ ] Verify that dumping firmware is possible
