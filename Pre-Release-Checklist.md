@@ -18,7 +18,7 @@ Things to test before publishing a new release. Those are mainly things that are
 * [ ] Spin up all motors
 * [ ] Spin up a single motor
 * [ ] Check that sliders are working
-* [ ] Verify that dumping firmware is possible
+* [ ] Verify that dumping firmware is possible (Last offset should be 8191)
 
 # AM32
 * [ ] Flash version 1.54
