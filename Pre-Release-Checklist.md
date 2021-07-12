@@ -1,5 +1,8 @@
 Things to test before publishing a new release. Those are mainly things that are hard/impossible to catch via automated testing because they actually need the real hardware to run on.
 
+# General
+* [] Check that a hint about working browsers is shown in an unsupported browser
+
 # BLHeli_S based
 * [ ] Flash Bluejay
 * [ ] Change settings - write, read, disconnect, read again
