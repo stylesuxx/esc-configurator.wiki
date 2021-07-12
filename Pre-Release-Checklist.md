@@ -21,7 +21,7 @@ Things to test before publishing a new release. Those are mainly things that are
 * [ ] Verify that dumping firmware is possible (Last offset should be 8191)
 
 # AM32
-* [ ] Flash version 1.54
+* [ ] Flash version 1.58
 * [ ] Check that settings can be changed and saved
 * [ ] Flash latest [bootloader updater](https://github.com/AlkaMotors/F051_Bootloader_Updater)
 * [ ] Make sure hint is shown to flash the firmware (TODO)
