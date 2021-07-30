@@ -23,6 +23,7 @@ Things to test before publishing a new release. Those are mainly things that are
 * [ ] Check that sliders are working
 * [ ] Verify that dumping firmware is possible (Last offset should be 8191)
 * [ ] Verify that JESC is properly detected and an unsupported message is shown
+* [ ] Verify that L Type MCUs are not detected as mistagged with BLHeli_S flashed
 
 # AM32
 * [ ] Flash version 1.58
