@@ -11,7 +11,7 @@ Things to test before publishing a new release. Those are mainly things that are
 * [ ] Make sure reading fails with a proper error message while melody is playing
 * [ ] Make sure reading settings works after melody finishes playing
 * [ ] Flash BlHeli_S
-* [ ] Make sure no settings where migrated from Bluejay
+* [ ] Make sure no settings are migrated from Bluejay
 * [ ] Disable common settings
 * [ ] Change common settings
 * [ ] Enable common settings and make sure common settings are shown out of sync
