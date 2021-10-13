@@ -15,6 +15,7 @@ Things to test before publishing a new release. Those are mainly things that are
 * [ ] Disable common settings
 * [ ] Change common settings
 * [ ] Enable common settings and make sure common settings are shown out of sync
+* [ ] Restore default settings
 * [ ] Flash [mistagged BlHeli_S firmware](https://gist.githubusercontent.com/stylesuxx/4ffb1e6fc1e945ea6e211bbeaee2ff74/raw/1e2b4757487f78297bd011266e3da9f1ad94885e/A_H_120_REV16_7_WRONG_TAG.HEX) and make sure that it is recognized as such
 * [ ] Check mistagged error message when selecting image to flash
 * [ ] Check that battery voltage is shown
