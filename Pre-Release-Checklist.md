@@ -33,6 +33,8 @@ Things to test before publishing a new release. Those are mainly things that are
 * [ ] Flash latest [bootloader updater](https://github.com/AlkaMotors/F051_Bootloader_Updater/releases)
 * [ ] Make sure hint is shown to flash the firmware (TODO)
 * [ ] Flash latest firmware
+* [ ] Check that melody editor is enabled
+* [ ] Check that melody is playing
 * [ ] Check that settings can be changed and saved
 * [ ] Check that battery voltage is shown
 * [ ] Spin up all motors
