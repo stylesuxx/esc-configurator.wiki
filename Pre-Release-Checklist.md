@@ -33,6 +33,7 @@ Things to test before publishing a new release. Those are mainly things that are
 * [ ] Verify that L Type MCUs are not detected as mistagged with BLHeli_S flashed
 
 # AM32
+* [ ] Verify that settings can be read
 * [ ] Flash version 1.58
 * [ ] Check that settings can be changed and saved
 * [ ] Flash latest [bootloader updater](https://github.com/AlkaMotors/F051_Bootloader_Updater/releases)
