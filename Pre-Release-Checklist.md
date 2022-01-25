@@ -1,15 +1,20 @@
 Things to test before publishing a new release. Those are mainly things that are hard/impossible to catch via automated testing because they actually need the real hardware to run on.
 
 # General
-* [ ] Check that a hint about working browsers is shown in an unsupported browser
+* [ ] Check that a hint about supported browsers is shown in Firefox
+* [ ] Check that a hint about supported browsers is shown in Brave
+* [ ] Check that Browser information is shown in the logs
 
 # BLHeli_S based
 * [ ] Flash Bluejay
 * [ ] Change settings - write, read, disconnect, read again
 * [ ] Flash different version of Bluejay, make sure settings are migrated
+* [ ] Make sure melody editor is playing melodies and highlighting notes properly
 * [ ] Change melody to a long melody, disconnect
 * [ ] Make sure reading fails with a proper error message while melody is playing
 * [ ] Make sure reading settings works after melody finishes playing
+* [ ] Enable pre-releases in settings, make sure that pre-releases are shown (if applicable)
+* [ ] Flash pre-release (if applicable)
 * [ ] Flash BlHeli_S
 * [ ] Make sure no settings are migrated from Bluejay
 * [ ] Disable common settings
