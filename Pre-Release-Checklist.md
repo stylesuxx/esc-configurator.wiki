@@ -15,6 +15,7 @@ Things to test before publishing a new release. Those are mainly things that are
 * [ ] Make sure reading settings works after melody finishes playing
 * [ ] Enable pre-releases in settings, make sure that pre-releases are shown (if applicable)
 * [ ] Flash pre-release (if applicable)
+* [ ] Check that blacklisted versions are not available for flashing
 * [ ] Flash BlHeli_S
 * [ ] Make sure no settings are migrated from Bluejay
 * [ ] Disable common settings
@@ -34,13 +35,17 @@ Things to test before publishing a new release. Those are mainly things that are
 
 # AM32
 * [ ] Verify that settings can be read
-* [ ] Flash version 1.58
+* [ ] Check that blacklisted versions are not available for flashing
+* [ ] Flash version 1.64
 * [ ] Check that settings can be changed and saved
+* [ ] Check that restoring the default settings works
 * [ ] Flash latest [bootloader updater](https://github.com/AlkaMotors/F051_Bootloader_Updater/releases)
 * [ ] Make sure hint is shown to flash the firmware (TODO)
+* [ ] Enable pre-releases
 * [ ] Flash latest firmware
 * [ ] Check that melody editor is enabled
 * [ ] Check that melody is playing
+* [ ] Check that a different melody can be written
 * [ ] Check that settings can be changed and saved
 * [ ] Check that battery voltage is shown
 * [ ] Spin up all motors
