@@ -1,7 +1,7 @@
 ## Brave Browser
 Unfortunately the Brave developers do not believe that their users can be trusted with Serial/USB devices. This is why - although Chromium based - Brave Browser does not support [esc-configurator.com](https://esc-configurator.com).
 
-## Browsers in Snap
+## Browsers via Snap
 When using Browsers installed via snap, it [might happen](https://github.com/stylesuxx/esc-configurator/issues/205) that no serial devices are shown in the Serial port selection Box. In this case you might want to try the following:
 
 ```
