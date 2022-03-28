@@ -4,6 +4,7 @@ Things to test before publishing a new release. Those are mainly things that are
 * [ ] Check that a hint about supported browsers is shown in Firefox
 * [ ] Check that a hint about supported browsers is shown in Brave
 * [ ] Check that Browser information is shown in the logs
+* [ ] Clear application cache in browser
 
 # BLHeli_S based
 * [ ] Flash Bluejay
