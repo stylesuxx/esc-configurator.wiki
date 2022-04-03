@@ -58,3 +58,4 @@ Things to test before publishing a new release. Those are mainly things that are
 * [ ] Create new release branch
 * [ ] Check that changelog contains all major changes
 * [ ] Bump all version numbers
+* [ ] Run test suit for a last time
