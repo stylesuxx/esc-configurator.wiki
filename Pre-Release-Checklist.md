@@ -16,7 +16,7 @@ Things to test before publishing a new release. Those are mainly things that are
 * [ ] Make sure reading settings works after melody finishes playing
 * [ ] Enable pre-releases in settings, make sure that pre-releases are shown (if applicable)
 * [ ] Flash pre-release (if applicable)
-* [ ] Check that blacklisted versions are not available for flashing
+* [ ] Check that blacklisted versions are not available for flashing (<=0.8)
 * [ ] Flash BlHeli_S
 * [ ] Make sure no settings are migrated from Bluejay
 * [ ] Disable common settings
@@ -55,4 +55,6 @@ Things to test before publishing a new release. Those are mainly things that are
 * [ ] Verify that dumping firmware is possible
 
 # Maintenance
+* [ ] Create new release branch
 * [ ] Check that changelog contains all major changes
+* [ ] Bump all version numbers
