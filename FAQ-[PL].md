@@ -27,7 +27,7 @@ Niestety nie ma łatwego sposobu, aby się o tym przekonać bez próbowania. Pod
 Niestety Apple nie chce wdrażać WebUSB ani WebSerial w swoich przeglądarkach, więc nie ma możliwości obsługi tego w telefonach z systemem iOS.
 
 ## Lokalizacja i tłumaczenie
-Dlaczego Twoja aplikacja internetowa nie obsługuje (jeszcze) mojego języka?
+### Dlaczego Twoja aplikacja internetowa nie obsługuje (jeszcze) mojego języka?
 Lokalizacją zajmują się wolontariusze z naszej społeczności. Jeśli Twój język nie jest jeszcze obsługiwany, możesz pomóc nam przetłumaczyć tę aplikację internetową na Twój język na [crowdin](https://crowdin.com/project/esc-configuratorcom) . Jeśli Twój język nie został jeszcze dodany, możesz [otworzyć problem](https://github.com/stylesuxx/esc-configurator/issues/new) lub wpaść na [niezgodę](https://discord.gg/QvSS5dk23C)
 
 ### Coś jest nie tak z ich tłumaczeniem języka XYZ.
