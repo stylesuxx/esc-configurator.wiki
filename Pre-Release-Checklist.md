@@ -10,6 +10,7 @@ Things to test before publishing a new release. Those are mainly things that are
 * [ ] Flash Bluejay
 * [ ] Change settings - write, read, disconnect, read again
 * [ ] Flash different version of Bluejay, make sure settings are migrated
+* [ ] Flash a single ESC > 1. Make sure information is updated accordingly
 * [ ] Make sure melody editor is playing melodies and highlighting notes properly
 * [ ] Change melody to a long melody, disconnect
 * [ ] Make sure reading fails with a proper error message while melody is playing
