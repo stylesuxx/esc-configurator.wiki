@@ -29,6 +29,7 @@ Things to test before publishing a new release. Those are mainly things that are
 * [ ] Check that battery voltage is shown
 * [ ] Spin up all motors
 * [ ] Spin up a single motor
+* [ ] Verify that motors stop spinning when disconnecting via button
 * [ ] Check that sliders are working
 * [ ] Enable advanced settings
 * [ ] Verify that dumping firmware is possible (8KiB - 8192Byte)
