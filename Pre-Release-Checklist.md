@@ -48,7 +48,7 @@ Things to test before publishing a new release. Those are mainly things that are
 # AM32
 * [ ] Verify that settings can be read
 * [ ] Check that blacklisted versions are not available for flashing
-* [ ] Flash version 1.64
+* [ ] Flash oldest available firmware
 * [ ] Check that settings can be changed and saved
 * [ ] Check that restoring the default settings works
 * [ ] Flash latest [bootloader updater](https://github.com/AlkaMotors/F051_Bootloader_Updater/releases)
