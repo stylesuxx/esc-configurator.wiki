@@ -8,6 +8,7 @@ Things to test before publishing a new release. Those are mainly things that are
 * [ ] Check that language is automatically detected
 * [ ] Make sure cookie banner is displayed
 * [ ] Make sure language selection is saved between reloads
+* [ ] Make sure cookie banner is not displayed after accepting
 
 # BLHeli_S based
 * [ ] Flash Bluejay
