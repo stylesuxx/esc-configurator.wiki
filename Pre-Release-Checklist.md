@@ -10,7 +10,7 @@ Things to test before publishing a new release. Those are mainly things that are
 * [ ] Make sure language selection is saved between reloads
 * [ ] Make sure cookie banner is not displayed after accepting
 
-# BLHeli_S based
+# BLHeli_S based (H & L)
 * [ ] Flash Bluejay
 * [ ] Change settings - write, read, disconnect, read again
 * [ ] Flash different version of Bluejay, make sure settings are migrated
