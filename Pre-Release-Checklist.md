@@ -5,6 +5,9 @@ Things to test before publishing a new release. Those are mainly things that are
 * [ ] Check that a hint about supported browsers is shown in Brave
 * [ ] Check that Browser information is shown in the logs
 * [ ] Clear application cache in browser
+* [ ] Check that language is automatically detected
+* [ ] Make sure cookie banner is displayed
+* [ ] Make sure language selection is saved between reloads
 
 # BLHeli_S based
 * [ ] Flash Bluejay
