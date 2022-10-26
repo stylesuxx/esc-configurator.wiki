@@ -36,9 +36,9 @@ Things to test before publishing a new release. Those are mainly things that are
 * [ ] Verify that motors stop spinning when disconnecting via button
 * [ ] Check that sliders are working
 * [ ] Enable advanced settings
+* [ ] Verify that L Type MCUs are not detected as mistagged with BLHeli_S flashed
 * [ ] Verify that dumping firmware is possible (8KiB - 8192Byte)
 * [ ] Verify that JESC is properly detected and an unsupported message is shown
-* [ ] Verify that L Type MCUs are not detected as mistagged with BLHeli_S flashed
 
 # AM32
 * [ ] Verify that settings can be read
