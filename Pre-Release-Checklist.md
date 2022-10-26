@@ -40,6 +40,11 @@ Things to test before publishing a new release. Those are mainly things that are
 * [ ] Verify that dumping firmware is possible (8KiB - 8192Byte)
 * [ ] Verify that JESC is properly detected and an unsupported message is shown
 
+## BB51 (X)
+* [ ] Manually flash firmware (for now)
+* [ ] Change settings - write, read, disconnect, read again
+* [ ] Change melody, make sure it is playing
+
 # AM32
 * [ ] Verify that settings can be read
 * [ ] Check that blacklisted versions are not available for flashing
