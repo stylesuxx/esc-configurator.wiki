@@ -11,7 +11,7 @@ Things to test before publishing a new release. Those are mainly things that are
 * [ ] Make sure cookie banner is not displayed after accepting
 
 # BLHeli_S based (H & L)
-* [ ] Flash Bluejay
+* [ ] Flash Bluejay* [ ] Flash Bluejay via Dropdown (latest stable version)
 * [ ] Change settings - write, read, disconnect, read again
 * [ ] Flash different version of Bluejay, make sure settings are migrated
 * [ ] Flash a single ESC > 1. Make sure information is updated accordingly
@@ -22,6 +22,7 @@ Things to test before publishing a new release. Those are mainly things that are
 * [ ] Enable pre-releases in settings, make sure that pre-releases are shown (if applicable)
 * [ ] Flash pre-release (if applicable)
 * [ ] Check that blacklisted versions are not available for flashing (<=0.8)
+* [ ] Flash a local version of Bluejay
 * [ ] Flash BlHeli_S
 * [ ] Make sure no settings are migrated from Bluejay
 * [ ] Disable common settings
@@ -39,11 +40,6 @@ Things to test before publishing a new release. Those are mainly things that are
 * [ ] Verify that L Type MCUs are not detected as mistagged with BLHeli_S flashed
 * [ ] Verify that dumping firmware is possible (8KiB - 8192Byte)
 * [ ] Verify that JESC is properly detected and an unsupported message is shown
-
-## BB51 (X)
-* [ ] Manually flash firmware (for now)
-* [ ] Change settings - write, read, disconnect, read again
-* [ ] Change melody, make sure it is playing
 
 # AM32
 * [ ] Verify that settings can be read
