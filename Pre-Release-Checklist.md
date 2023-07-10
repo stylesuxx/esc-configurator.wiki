@@ -38,7 +38,9 @@ Things to test before publishing a new release. Those are mainly things that are
 * [ ] Verify that motors stop spinning when disconnecting via button
 * [ ] Check that sliders are working
 * [ ] Enable advanced settings
-* [ ] Verify that dumping firmware is possible (14.9KiB - 8192Byte via Hex editor)
+* [ ] Verify that dumping firmware is possible (resulting in a hex file)
+* [ ] Change settings / flash different Bluejay version
+* [ ] Flash back the previously dumped hex file
 * [ ] Verify that L Type MCUs are not detected as mistagged with BLHeli_S flashed
 * [ ] Verify that JESC is properly detected and an unsupported message is shown
 
