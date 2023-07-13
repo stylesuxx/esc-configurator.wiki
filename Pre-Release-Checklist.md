@@ -63,6 +63,10 @@ Things to test before publishing a new release. Those are mainly things that are
 * [ ] Spin up a single motor
 * [ ] Check that sliders are working
 * [ ] Verify that dumping firmware is possible
+* [ ] Read with latest offline tool
+* [ ] Check that the settings match what was set with esc-configurator
+* [ ] Write settings with offline tool
+* [ ] Check that settings match with what was written with the offline tool
 
 # Maintenance
 * [ ] Create new release branch
