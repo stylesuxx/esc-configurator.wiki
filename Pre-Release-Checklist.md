@@ -41,6 +41,7 @@ Things to test before publishing a new release. Those are mainly things that are
 * [ ] Verify that dumping firmware is possible (resulting in a hex file)
 * [ ] Change settings / flash different Bluejay version
 * [ ] Flash back the previously dumped hex file
+* [ ] Verify that an ESC with the "**FLASH*FAILED**" status is still shown in the listing and can be recovered
 * [ ] Verify that L Type MCUs are not detected as mistagged with BLHeli_S flashed
 * [ ] Verify that JESC is properly detected and an unsupported message is shown
 
