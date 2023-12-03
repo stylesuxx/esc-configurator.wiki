@@ -59,11 +59,11 @@ Things to test before publishing a new release. Those are mainly things that are
 * [ ] Check that melody is playing
 * [ ] Check that a different melody can be written
 * [ ] Check that settings can be changed and saved
+* [ ] Verify that dumping firmware is possible
 * [ ] Check that battery voltage is shown
 * [ ] Spin up all motors
 * [ ] Spin up a single motor
 * [ ] Check that sliders are working
-* [ ] Verify that dumping firmware is possible
 * [ ] Read with latest offline tool
 * [ ] Check that the settings match what was set with esc-configurator
 * [ ] Write settings with offline tool
